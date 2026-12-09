@@ -1,0 +1,9 @@
+{
+  "library_root": "",
+  "outbox": "",
+  "revit_version": "2026",
+  "name_regex": "^[A-Za-z0-9][A-Za-z0-9_\\-]*$",
+  "size_limit_mb": 5,
+  "showroom_spacing_m": 3.0,
+  "diroots_settings": ""
+}
