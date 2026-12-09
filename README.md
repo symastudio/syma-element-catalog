@@ -54,7 +54,7 @@ The extension adds an **Element Catalog** panel to a **SYMA** tab in Revit.
 **With the pyRevit CLI**
 
 ```bash
-pyrevit extend ui SYMA_ElementCatalog https://github.com/symastudio/syma-element-catalog.git
+pyrevit extend ui SYMA_ElementCatalog https://github.com/symastudio/syma-element-catalog.git --branch=main
 ```
 
 **Manually**
